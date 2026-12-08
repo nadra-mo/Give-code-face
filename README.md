@@ -1,4 +1,4 @@
-# Give Your Code a Face
+# Give Code Face
 
 ## Project Information
 
