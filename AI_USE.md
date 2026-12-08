@@ -1,7 +1,11 @@
+Platform: Lovable
+
 Lovable prompt  Here is my Python program. Build a simple, mobile-friendly web page that does exactly the same thing. Keep every rule, number and condition from my code the same. Don't add new features.
 The website should have a clear and simple layout where users can enter their three course scores and see their individual letter grades, individual Pass or Fail results, overall average and overall verdict.
 Make sure the website also handles invalid scores in the same way as my Python program.
 Here is my Python code:
+````
+
 # -*- coding: utf-8 -*-
 """Untitled1.ipynb
 
@@ -78,4 +82,6 @@ else:
     else:
      overall_result = "Overall Fail"
     print(overall_result)
+    ````
+    
 What this prompt did: It asked Lovable to turn my Python Grade Checker program into a simple, mobile-friendly website while keeping the same grading rules and calculations.
